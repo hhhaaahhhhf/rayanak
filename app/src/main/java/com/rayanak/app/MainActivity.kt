@@ -92,7 +92,7 @@ fun RayanakApp(points: Int, completed: Int, onEarn: (Int) -> Unit) {
                         label = { Text(item, fontSize = 11.sp) },
                         colors = NavigationBarItemDefaults.colors(
                             selectedIconColor = Teal, selectedTextColor = Teal,
-                            indicatorColor = Teal.copy(alpha = 0.15),
+                            indicatorColor = Teal.copy(alpha = 0.15f),
                             unselectedIconColor = Muted, unselectedTextColor = Muted
                         )
                     )
